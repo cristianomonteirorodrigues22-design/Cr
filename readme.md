@@ -46,3 +46,14 @@ _Every dollar matters, whether it's VC money or our own. Before any purchase, as
 _Great things take time. Trust our methods, respect our workflows, and believe in the vision. When processes feel slow, remember: they're designed to prevent bigger problems down the road._
 
 ***
+
+## Scraper
+
+A small CLI script (`scraper.py`) is included, powered by [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) with an OpenAI backend.
+
+```bash
+pip install -r requirements.txt
+cp .env.example .env   # then set OPENAI_API_KEY
+
+python scraper.py https://example.com "Extract the page title and all links"
+```
